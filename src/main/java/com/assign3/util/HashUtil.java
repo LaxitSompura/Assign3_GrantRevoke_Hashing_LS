@@ -25,7 +25,7 @@ public class HashUtil {
     }
 
     /**
-     * If you want SHA-512 instead, use this method and store 128-char hex.
+     *another method of SHA-512, use this method and store 128-char hex.
      */
     public static String sha512(String input) throws Exception {
         MessageDigest md = MessageDigest.getInstance("SHA-512");

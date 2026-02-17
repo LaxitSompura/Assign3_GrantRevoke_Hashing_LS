@@ -5,12 +5,10 @@ import java.sql.DriverManager;
 
 /**
  * DBUtil centralizes JDBC connection logic.
- * In demo: explain you avoid repeating connection code in every DAO method.
  */
 public class DBUtil {
 
-    // Change these values based on your MySQL setup.
-    // For demo: use the restricted user created by GRANT.
+    // Change these values based on MySQL setup.
 	private static final String URL =
 			"jdbc:mysql://localhost:3306/assign3_security?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
     private static final String USER = "comp3026_w2026_ls"; // <-- your initials

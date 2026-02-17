@@ -25,7 +25,7 @@ public class UserDAO {
         try (Connection con = DBUtil.getConnection();
              PreparedStatement ps = con.prepareStatement(sql)) {
 
-            // PreparedStatement prevents SQL injection and is required by assignment
+            // PreparedStatement prevents SQL injection 
             ps.setString(1, u.getUsername());
             ps.setString(2, u.getPasswordHash());
             ps.setString(3, u.getMobile());

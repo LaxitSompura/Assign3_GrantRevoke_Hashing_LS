@@ -35,7 +35,7 @@ public class RegisterServlet extends HttpServlet {
             String email = request.getParameter("email");
 
             // 2) Hash the password (SHA-256)
-            // In demo: emphasize password is hashed BEFORE DAO insert
+            
             String hashed = HashUtil.sha256(password);
 
             // 3) Prepare model object
@@ -54,7 +54,7 @@ public class RegisterServlet extends HttpServlet {
             request.getRequestDispatcher("result.jsp").forward(request, response);
 
         } catch (Exception e) {
-            // If DB user doesn't have INSERT, this will fail (useful for revoke demo)
+            // If DB user doesn't have INSERT, this will fail 
             request.setAttribute("status", "ERROR: " + e.getMessage());
             request.setAttribute("hash", "N/A");
             request.getRequestDispatcher("result.jsp").forward(request, response);
