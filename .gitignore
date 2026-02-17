@@ -1,0 +1,16 @@
+# Build folders
+/bin/
+/target/
+/build/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
